@@ -24,14 +24,14 @@ Desarrollador de software enfocado en la construcción de sistemas web robustos,
 
 ---
 
-### 🚀 Áreas de Especialización
-- 🧠 **Agentes de IA & RAG:** Implementación de flujos de trabajo inteligentes con LangChain y almacenamiento en bases de datos vectoriales.
-- ⚡ **Desarrollo Backend:** API RESTful escalables con PHP (Laravel, CodeIgniter 4), Python y Node.js.
-- 🔬 **Inteligencia Artificial & Redes Neuronales:** Entrenamiento de modelos predictivos y arquitecturas de aprendizaje profundo.
-- 📊 **Gestión de Datos:** Optimización de bases de datos relacionales y estructuras de alta velocidad para embeddings.
+###  Áreas de Especialización
+-  **Agentes de IA & RAG:** Implementación de flujos de trabajo inteligentes con LangChain y almacenamiento en bases de datos vectoriales.
+-  **Desarrollo Backend:** API RESTful escalables con PHP (Laravel, CodeIgniter 4), Python y Node.js.
+-  **Inteligencia Artificial & Redes Neuronales:** Entrenamiento de modelos predictivos y arquitecturas de aprendizaje profundo.
+-  **Gestión de Datos:** Optimización de bases de datos relacionales y estructuras de alta velocidad para embeddings.
 
 ---
 
-### 📫 Contacto
-- 🌐 **Ubicación:** Perú
-- 💼 **GitHub:** [macroinformatica](https://github.com/macroinformatica)
+###  Contacto +51989855739
+- **Ubicación:** Perú
+- **GitHub:** [macroinformatica](https://github.com/macroinformatica)
